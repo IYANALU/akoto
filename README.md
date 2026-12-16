@@ -6,7 +6,7 @@ A free grammar and writing assistant. It runs on your computer with no subscript
 
 Get the file for your device from the [latest release](../../releases/latest).
 
-### Windows 10 and 11: `Akoto-1-Windows.zip`
+### Windows 10 and 11: `Akoto1Windows.zip`
 
 1. Unzip it, open the `Akoto` folder and double-click `Akoto.exe`.
 2. **Windows may say "Windows protected your PC".** The app is not code-signed. Click **More info**, then **Run anyway**.
