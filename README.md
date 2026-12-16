@@ -1,0 +1,23 @@
+# Àkọtọ́
+
+A free grammar and writing assistant. It runs on your computer with no subscription, and your text stays on your machine.
+
+## Download
+
+Get the file for your device from the [latest release](../../releases/latest).
+
+### Windows 10 and 11: `Akoto-1-Windows.zip`
+
+1. Unzip it, open the `Akoto` folder and double-click `Akoto.exe`.
+2. **Windows may say "Windows protected your PC".** The app is not code-signed. Click **More info**, then **Run anyway**.
+3. In Word, PowerPoint, Outlook, Google Docs or Gmail, highlight some text and click the small **A** button. Fix the suggestions, then press **Replace in document**.
+4. Hover over a word for an explanation, or pause on a sentence to see how clear it is.
+
+No administrator rights needed. Don't run it as administrator.
+
+### Mac: `Akoto-2-Mac.zip`
+
+1. Unzip it and drag `Akoto.app` into your Applications folder.
+2. **First launch: right-click the app and choose Open**, then click Open again. The app is not notarized by Apple.
+3. Allow it under **System Settings > Privacy & Security > Accessibility** and **Input Monitoring**.
+4. Look for the **A** in your menu bar. Select some text in any app and press **Control+Option+Command+G**, or choose "Fix selected text" from the menu.
