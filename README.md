@@ -15,7 +15,7 @@ Get the file for your device from the [latest release](../../releases/latest).
 
 No administrator rights needed. Don't run it as administrator.
 
-### Mac: `Akoto-2-Mac.zip`
+### Mac: `Akoto2MacAppleSilicon.zip` (M1 and newer) or `Akoto3MacIntel.zip` (older Macs)
 
 1. Unzip it and drag `Akoto.app` into your Applications folder.
 2. **First launch: right-click the app and choose Open**, then click Open again. The app is not notarized by Apple.
