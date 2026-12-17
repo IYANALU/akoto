@@ -15,6 +15,15 @@ Get the file for your device from the [latest release](../../releases/latest).
 
 No administrator rights needed. Don't run it as administrator.
 
+### Browser extension: `Akoto4Extension.zip` (Chrome, Edge, Brave)
+
+Underlines mistakes in any text box on any website and fixes them in one click. Everything is checked inside your browser, so your writing is never sent anywhere. See [PRIVACY.md](PRIVACY.md).
+
+1. Unzip it somewhere you will keep it (the browser loads it from that folder).
+2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
+3. Click **Load unpacked** and choose the `Akoto-extension` folder.
+4. Click into any text box and start typing. Click the black **A** button for your score and a list of fixes.
+
 ### Mac: `Akoto2MacAppleSilicon.zip` (M1 and newer) or `Akoto3MacIntel.zip` (older Macs)
 
 1. Unzip it and drag `Akoto.app` into your Applications folder.
