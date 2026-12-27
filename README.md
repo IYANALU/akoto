@@ -1,6 +1,6 @@
 # Àkọtọ́
 
-A free grammar and writing assistant. It runs on your computer with no subscription, and your text stays on your machine.
+A free grammar and writing assistant. It runs on your computer with no subscription, and your text stays on your machine unless you turn on the optional AI suggestions, which send it to Anthropic.
 
 ## Download
 
